@@ -1,0 +1,20 @@
+{
+  "name": "ResQTap Emergency SOS",
+  "short_name": "ResQTap",
+  "description": "Local-first, zero-typing emergency SOS, survival triage, and offline Medical ICE card.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
